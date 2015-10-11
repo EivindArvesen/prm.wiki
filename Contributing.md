@@ -14,4 +14,4 @@ Pull requests that do not pass the CI tests will not be merged.
 
 Any pull request containing new functionality should also implement new tests accordingly, using [Bats](https://github.com/sstephenson/bats). The project tests can be found in the `./tests` folder.
 
-You can run all tests locally by issuing `bash tests/run-tests.sh`
+You can run all tests locally by issuing `bash tests/run-tests.sh` in the root project folder of prm.
